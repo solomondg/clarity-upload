@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 *.tmp
 .DS_Store
+
+assets/liblibre_receiver_skb.so

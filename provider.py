@@ -3,7 +3,8 @@
 
 The application signing/encryption keys and the session-key unwrap routine come
 from the Dexcom G7 Android app (extracted into Juggluco's bundled
-liblibre_receiver_skb.so, GPL-3.0-or-later, j-kaltes/Juggluco).  We read the
+liblibre_receiver_skb.so, GPL-3.0-or-later, j-kaltes/Juggluco). install.sh
+fetches this library from the Juggluco 11.5.6 APK into assets/.  We read the
 jg_clarity_abi table straight out of that library and run its ARM64 unwrap
 function under Unicorn.
 

@@ -3,8 +3,9 @@
 ## Juggluco
 
 - Project: [j-kaltes/Juggluco](https://github.com/j-kaltes/Juggluco)
-- File: `assets/liblibre_receiver_skb.so`, copied from the Juggluco 11.5.6 APK
-  (from the Juggluco SourceForge releases).
+- File: `assets/liblibre_receiver_skb.so`, extracted at install time from the
+  Juggluco 11.5.6 APK (SourceForge) by `install.sh`; not committed to this repo.
+  SHA-256: `7b946a3012ad278a74c9cccfc7da615582a494ae963439e8c9f0b6931b7fa038`.
 - License: GPL-3.0-or-later (Juggluco is GPL-3.0-or-later).
 - What it provides: the ARM64 `jg_clarity_abi` table — the Dexcom G7 application
   key table (`HSK_*`, `QEK_*`, `REK_*`, `WBCloakedSigKey`), the byte substitution

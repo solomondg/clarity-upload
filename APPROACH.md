@@ -481,8 +481,8 @@ built its usual reports and patterns from them.
 
 - `~/code/clarity-upload/clarity_upload.py` — CLI and protocol client.
 - `~/code/clarity-upload/provider.py` — app key table, Unicorn unwrap, sealing.
-- `~/code/clarity-upload/assets/liblibre_receiver_skb.so` — provider library
-  from Juggluco 11.5.6.
+- `assets/liblibre_receiver_skb.so` — provider library extracted from the
+  Juggluco 11.5.6 APK by `install.sh` (not committed).
 - `~/.local/bin/clarity-upload` — wrapper to the project `.venv`.
 - `~/.config/clarity-upload/config.json`, `state.json`, `mtls.pem` — tokens,
   endpoints, client cert, sequence, uploaded timestamps, sensor sessions, pending

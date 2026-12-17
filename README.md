@@ -20,7 +20,7 @@ G7 app.
 ## Requirements
 
 - Python 3.10+ (Linux/macOS tested; Windows should work through WSL but is untested)
-- For `clarity-upload login`: Google Chrome or Chromium (the login window is
+- Install needs `curl` and Python 3.10+. For `clarity-upload login`: Google Chrome or Chromium (the login window is
   driven with Playwright; `--paste` works without a browser if needed)
 - Optional for `clarity-upload upload`: a Nightscout server
 - For `clarity-backfill`: an xDrip+ CSV export
@@ -34,8 +34,11 @@ cd clarity-upload
 ```
 
 `install.sh` creates `.venv/` in the repo, installs the dependencies from
-`requirements.txt`, and symlinks `clarity-upload` and `clarity-backfill` into
-`~/.local/bin`. Make sure `~/.local/bin` is on your `PATH`.
+`requirements.txt`, downloads the public Juggluco 11.5.6 APK (~34 MB) and extracts
+its Clarity provider library into `assets/` (verified by SHA-256), and symlinks
+`clarity-upload` and `clarity-backfill` into `~/.local/bin`. Make sure
+`~/.local/bin` is on your `PATH`. Set `JUGGLUCO_APK=/path/to/Juggluco-11.5.6.apk`
+to skip the download.
 
 Manual install:
 
@@ -203,9 +206,10 @@ record fields, and all the dead ends along the way.
 - `clarity_upload.py` — CLI, OAuth, discovery, certificate, records, upload loop
 - `provider.py` — app key table reader, ARM64 unwrap via Unicorn, AES/HMAC sealing
 - `backfill_csv.py` — CSV importer/backfill with progress bar
-- `assets/liblibre_receiver_skb.so` — provider library copied from Juggluco 11.5.6 APK
+- `assets/liblibre_receiver_skb.so` — provider library (not committed; fetched from the Juggluco 11.5.6 APK by `install.sh`)
 - `install.sh`, `requirements.txt`, `LICENSE` — packaging and GPL license
 - `APPROACH.md` — reverse-engineering write-up and protocol reference
+- `RECAPTURE.md` — what to do if Dexcom changes the protocol (MITM/Frida capture, key extraction, test-account recipe)
 - `THIRD_PARTY.md` — attribution and license notes
 
 ## Credits
