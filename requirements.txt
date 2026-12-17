@@ -1,0 +1,5 @@
+cryptography>=41
+requests>=2.28
+unicorn>=2.0
+pyelftools>=0.29
+playwright>=1.40

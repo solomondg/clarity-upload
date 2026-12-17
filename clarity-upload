@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+SELF="$(readlink -f "${BASH_SOURCE[0]}")"
+DIR="$(dirname "$SELF")"
+exec "$DIR/.venv/bin/python" "$DIR/clarity_upload.py" "$@"
